@@ -1,0 +1,19 @@
+button,
+.button-link {
+  background-color: #d9bebf;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+button:hover,
+.button-link:hover {
+  opacity: 0.9;
+}

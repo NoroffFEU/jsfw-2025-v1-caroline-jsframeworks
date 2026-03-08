@@ -67,24 +67,24 @@ export default function ContactPage() {
   return (
     <main
       style={{
-        maxWidth: "600px",
+        maxWidth: "900px",
         margin: "0 auto",
         padding: "60px 20px",
-        textAlign: "center",
+        textAlign: "left",
       }}
     >
-      <h1 style={{ marginBottom: "40px" }}>Contact Us</h1>
+      <h1 style={{ marginBottom: "40px", textAlign: "center" }}>Contact Us</h1>
 
       <form
         onSubmit={handleSubmit}
         style={{
           display: "flex",
           flexDirection: "column",
-          gap: "18px",
-          textAlign: "left",
+          gap: "20px",
+          alignItems: "center",
         }}
       >
-        <div>
+        <div style={{ width: "60%" }}>
           <label>Full Name</label>
           <input
             type='text'
@@ -95,7 +95,7 @@ export default function ContactPage() {
               padding: "10px",
               borderRadius: "6px",
               border: "1px solid #ccc",
-              marginTop: "5px",
+              marginTop: "6px",
             }}
           />
           {errors.fullName && (
@@ -103,7 +103,7 @@ export default function ContactPage() {
           )}
         </div>
 
-        <div>
+        <div style={{ width: "60%" }}>
           <label>Email</label>
           <input
             type='email'
@@ -114,7 +114,7 @@ export default function ContactPage() {
               padding: "10px",
               borderRadius: "6px",
               border: "1px solid #ccc",
-              marginTop: "5px",
+              marginTop: "6px",
             }}
           />
           {errors.email && (
@@ -122,7 +122,7 @@ export default function ContactPage() {
           )}
         </div>
 
-        <div>
+        <div style={{ width: "60%" }}>
           <label>Subject</label>
           <input
             type='text'
@@ -133,7 +133,7 @@ export default function ContactPage() {
               padding: "10px",
               borderRadius: "6px",
               border: "1px solid #ccc",
-              marginTop: "5px",
+              marginTop: "6px",
             }}
           />
           {errors.subject && (
@@ -141,10 +141,10 @@ export default function ContactPage() {
           )}
         </div>
 
-        <div>
+        <div style={{ width: "60%" }}>
           <label>Message</label>
           <textarea
-            rows={5}
+            rows={6}
             value={message}
             onChange={(e) => setMessage(e.target.value)}
             style={{
@@ -152,7 +152,7 @@ export default function ContactPage() {
               padding: "10px",
               borderRadius: "6px",
               border: "1px solid #ccc",
-              marginTop: "5px",
+              marginTop: "6px",
             }}
           />
           {errors.message && (
@@ -165,23 +165,17 @@ export default function ContactPage() {
           style={{
             backgroundColor: "#D9BEBF",
             color: "white",
-            padding: "10px 16px",
+            padding: "10px 18px",
             borderRadius: "6px",
             border: "none",
             fontWeight: 600,
             cursor: "pointer",
-            alignSelf: "center",
-            marginTop: "10px",
           }}
         >
           Send Message
         </button>
 
-        {successMessage && (
-          <p style={{ color: "green", textAlign: "center" }}>
-            {successMessage}
-          </p>
-        )}
+        {successMessage && <p style={{ color: "green" }}>{successMessage}</p>}
       </form>
     </main>
   );

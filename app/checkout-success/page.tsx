@@ -14,13 +14,13 @@ export default function CheckoutSuccessPage() {
       style={{
         maxWidth: "800px",
         margin: "0 auto",
-        padding: "60px 20px",
+        padding: "150px 20px",
         textAlign: "center",
       }}
     >
-      <h1 style={{ marginBottom: "20px" }}>Thank you for your order!</h1>
+      <h1 style={{ marginBottom: "40px" }}>Thank you for your order!</h1>
 
-      <p style={{ marginBottom: "30px", fontSize: "18px" }}>
+      <p style={{ marginBottom: "40px", fontSize: "18px" }}>
         Your checkout was successful.
       </p>
 
